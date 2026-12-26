@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(241, 245, 249);
+}
+
+header {
+    background-color: rgb(20, 184, 166);
+    text-align: center;
+    color: white;
+    padding: 20px;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.board {
+    display: flex;
+    gap: 24px;
+    margin: 30px;
+}
+
+.column {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.column-title {
+    font-size: 20px;
+    margin-bottom: 16px;
+    color: rgb(30, 41, 59);
+
+}
+
+.task-form {
+    background-color: rgb(248, 250, 252);
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    gap: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    margin: 24px 30px;
+}
+
+.task-input {
+    width: 200px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid rgb(203, 213, 225);
+}
+
+#task-priority, #filter-priority {
+    border-radius: 6px;
+    border: 1px solid rgb(203, 213, 225);
+    padding: 8px;
+}
+
+#task-priority {
+    width: 65px;
+
+}
+
+#add-task {
+    background-color: rgb(20, 184, 166);
+    color: white;
+    border-radius: 8px;
+    padding: 10px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+#add-task:hover {
+    background-color: rgb(13, 148, 136);
+}
+
+.filter-select {
+    width: 120px;
+}
+
+.filter-container {
+    margin: 24px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6px;
+}
+
+#clearCompletedTasks {
+    background-color: rgb(45, 160, 150);
+    color: white;
+    border-radius: 8px;
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#clearCompletedTasks:hover {
+    background-color: rgb(13, 148, 136);
+}
+
+
+.task-card {
+    background-color: rgb(255, 255, 255);
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    margin-bottom: 12px;
+    border-left: 4px solid red;
+    transition: 0.2s;
+}
+
+.task-card:hover {
+    transform: translateY(-3px);
+}
+
+.task-card.priority-medium {
+    border-left: 4px solid orange;
+}
+
+.task-card.priority-low {
+    border-left: 4px solid green;
+}
+
+.task-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+
+}
+
+.task-description {
+    font-size: 14px;
+    color: rgb(100, 116, 139);
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.task-priority {
+    color: white;
+    border-radius: 20px;
+    padding: 5px;
+    display: inline-block;
+}
+
+.priority-high {
+    background-color: red;
+}
+
+.priority-medium {
+    background-color: orange;
+}
+
+.priority-low {
+    background-color: green;
+}
+
+.task-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.task-btn {
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    transition: 0.2s;
+
+}
+
+#toDoList, #inProgressList, #doneList {
+    list-style: none;
+}
+
+.backBtn {
+    background-color: rgb(75, 85, 99);
+}
+
+.nextBtn {
+    background-color: rgb(20, 184, 166);
+}
+
+.nextBtn:hover {
+    background-color: rgb(13, 148, 136);
+}
+
+#toDoCount, #inProgressCount, #doneCount {
+    background-color: rgb(226, 232, 240);
+    border-radius: 20px;
+    padding: 4px 9px;
+    display: inline-block;
+}
+
+.filter-group {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.column:first-child {
+    background-color: rgb(224, 242, 254);
+}
+
+.column:nth-child(2) {
+    background-color: rgb(254, 243, 199);
+}
+
+.column:last-child {
+    background-color: rgb(209, 250, 229);
+}
