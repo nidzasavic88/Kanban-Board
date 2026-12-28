@@ -126,19 +126,21 @@ header h1 {
     transform: translateY(-3px);
 }
 
-.task-card.priority-medium {
+.task-card.task-low {
+    border-left: 4px solid green;
+}
+
+.task-card.task-medium {
     border-left: 4px solid orange;
 }
 
-.task-card.priority-low {
-    border-left: 4px solid green;
+.task-card.task-high {
+    border-left: 4px solid red;
 }
 
 .task-title {
     font-size: 20px;
     font-weight: bold;
-    color: black;
-
 }
 
 .task-description {
